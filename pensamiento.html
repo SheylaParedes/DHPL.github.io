@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pensamiento logico</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --blue: #3498db; --orange: #f39c12; --bg: #f4f7f6; }
+        body { font-family: 'Quicksand', sans-serif; margin: 0; background: var(--bg); }
+        
+        header {
+    background-color: #3498db;
+    padding: 10px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.logo-container {
+    background: white;
+    padding: 8px 15px;
+    border-radius: 15px; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    transition: transform 0.2s;
+}
+
+.logo-container:hover {
+    transform: scale(1.05); 
+}
+
+.logo-img {
+    height: 45px; 
+    width: auto;
+    display: block;
+}
+
+.top-nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+        .tabs-nav { display: flex; justify-content: center; gap: 15px; margin-top: -30px; }
+        .tab-link { 
+            background: white; text-decoration: none; color: #333; padding: 20px; width: 120px; 
+            text-align: center; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); transition: 0.3s; 
+            font-weight: bold; border-bottom: 5px solid transparent;
+        }
+        .tab-link:hover { transform: translateY(-5px); }
+    
+        .tab-link.active { border-bottom: 5px solid var(--orange); color: var(--blue); }
+
+        /* Contenedor principal con mucho espacio entre texto e imagen */
+.main-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Empuja el texto a un lado y la imagen al otro */
+    max-width: 1100px;
+    margin: 40px auto;
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    gap: 80px; /* Espacio extra de separación */
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+}
+
+.text {
+    flex: 1.2; /* El texto ocupa un poco más de espacio */
+}
+
+.image {
+    flex: 0.8; /* La imagen es ligeramente más pequeña para que no compita con el texto */
+    display: flex;
+    justify-content: flex-end;
+}
+
+.image img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 0px #f39c12; /* Un detalle visual naranja tipo Scratch */
+}
+
+
+.subtitle {
+    color: #f39c12;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+/* Estilo para la lista de puntos */
+.logic-list {
+    list-style: none;
+    padding: 0;
+}
+
+.logic-list li {
+    margin-bottom: 15px;
+    padding-left: 30px;
+    position: relative;
+}
+
+.logic-list li::before {
+    content: "➔";
+    position: absolute;
+    left: 0;
+    color: #3498db;
+    font-weight: bold;
+}
+        h1 { color: var(--blue); }
+
+        footer{
+  background:#2d2d2d;
+  color:white;
+  text-align:center;
+  padding:30px;
+  margin-top:40px;
+}
+
+@media(max-width:768px){
+  .grid-2{
+    grid-template-columns:1fr;
+  }
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo-container">
+        <img src="LOGO.png" alt="Logo DHPL" class="logo-img">
+    </a>
+    
+    <nav class="top-nav">
+        <a href="Información.html">Aprende</a>
+        <a href="videojuegos.html">Juega</a>
+    </nav>
+</header>
+
+<div style="background: var(--blue); height: 80px;"></div>
+
+<nav class="tabs-nav">
+    <a href="Información.html" class="tab-link active">📄<br>Información</a>
+    <a href="pensamiento.html" class="tab-link active">🧠<br>Pensamiento logico</a>
+    <a href="scratch.html" class="tab-link active">😸<br> Scratch</a>
+</nav>
+
+<main class="main-content">
+    <div class="text">
+        <h1>Relación entre Pensamiento Lógico y Scratch</h1>
+        
+        <p>
+            El <strong>pensamiento lógico</strong> es la capacidad de organizar ideas para llegar a una solución. 
+            Scratch funciona como un "gimnasio mental" donde los estudiantes no solo juegan, sino que aprenden a:
+        </p>
+        
+        <ul class="logic-list">
+            <li><strong>Secuenciación:</strong> Ordenar pasos lógicos para que un personaje se mueva.</li>
+            <li><strong>Resolución de Problemas:</strong> Identificar por qué un código no funciona y corregirlo (debugging).</li>
+            <li><strong>Pensamiento Algorítmico:</strong> Diseñar una serie de instrucciones claras para ejecutar una tarea compleja.</li>
+        </ul>
+
+        <p>
+            Al usar Scratch, la programación deja de ser abstracta y se convierte en algo visual y tangible, 
+            facilitando que el cerebro procese conceptos matemáticos y lógicos de forma natural.
+        </p>
+    </div>
+
+    <div class="image">
+        <img src="imagenp.png" alt="Lógica con Scratch">
+    </div>
+</main>
+
+<main class="main-content">
+    <div class="text">
+        <h1>Pero,¿Qué es el pensamiento lógico?</h1>
+        <p>El pensamiento lógico es la capacidad de analizar, organizar y relacionar ideas de manera coherente para comprender situaciones, resolver problemas y tomar decisiones fundamentadas. Permite identificar causas y consecuencias, establecer secuencias, reconocer patrones y aplicar reglas, siendo una habilidad esencial en el aprendizaje, especialmente en áreas como matemáticas, ciencias y programación.      </p>
+            <div class="image">
+        <img src="logico1.png" alt="icon"> 
+        </div>
+</main>
+<main class="main-content">
+    <div class="text">
+        <h1>Importancia en los estudiantes</h1>
+        <p>El pensamiento lógico es importante para los estudiantes porque les permite analizar problemas, organizar ideas y encontrar soluciones de manera ordenada y razonada. Esta habilidad fortalece la toma de decisiones, mejora el aprendizaje en distintas áreas académicas y facilita la comprensión de conceptos matemáticos y científicos.</p>
+            <div class="image">
+         <img src="estudiantes.jpg" alt="icon">
+        </div>
+</main>
+<main class="main-content">
+    <div class="text">
+        <h1>Beneficios del pensamiento lógico</h1>
+         <ul class="logic-list">
+                    <li>Mejora la resolución de problemas.</li>
+                    <li>Facilita la toma de decisiones.</li>
+                    <li>Fortalece matemáticas y programación.</li>
+                    <li>Desarrolla pensamiento crítico.</li>
+                    <li>Permite identificar y corregir errores.</li>
+                    <li>Favorece el aprendizaje autónomo.</li>
+                </ul>
+        </div>
+</main>
+     
+<footer>
+<p>Proyecto de grado  | 2025 - 2026</p>
+</footer>
+
+</body>
+</html>

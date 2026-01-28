@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Aprende</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --blue: #3498db; --orange: #f39c12; --bg: #f4f7f6; }
+        body { font-family: 'Quicksand', sans-serif; margin: 0; background: var(--bg); }
+        
+        header {
+    background-color: #3498db;
+    padding: 10px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.logo-container {
+    background: white;
+    padding: 8px 15px;
+    border-radius: 15px; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    transition: transform 0.2s;
+}
+
+.logo-container:hover {
+    transform: scale(1.05); 
+}
+
+.logo-img {
+    height: 45px; 
+    width: auto;
+    display: block;
+}
+
+.top-nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+        .tabs-nav { display: flex; justify-content: center; gap: 15px; margin-top: -30px; }
+        .tab-link { 
+            background: white; text-decoration: none; color: #333; padding: 20px; width: 120px; 
+            text-align: center; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); transition: 0.3s; 
+            font-weight: bold; border-bottom: 5px solid transparent;
+        }
+        .tab-link:hover { transform: translateY(-5px); }
+    
+        .tab-link.active { border-bottom: 5px solid var(--orange); color: var(--blue); }
+
+        .main-content { 
+            max-width: 1000px; margin: 50px auto; background: white; padding: 40px; 
+            border-radius: 20px; display: flex; align-items: center; gap: 40px; 
+        }
+        .text { flex: 1; }
+        .image { flex: 1; }
+        .image img { width: 100%; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        h1 { color: var(--blue); }
+
+        footer{
+  background:#2d2d2d;
+  color:white;
+  text-align:center;
+  padding:30px;
+  margin-top:40px;
+}
+
+@media(max-width:768px){
+  .grid-2{
+    grid-template-columns:1fr;
+  }
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo-container">
+        <img src="LOGO.png" alt="Logo DHPL" class="logo-img">
+    </a>
+    
+    <nav class="top-nav">
+        <a href="Información.html">Aprende</a>
+        <a href="videojuegos.html">Juega</a>
+    </nav>
+</header>
+
+<div style="background: var(--blue); height: 80px;"></div>
+
+<nav class="tabs-nav">
+    <a href="Información.html" class="tab-link active">📄<br>Información</a>
+    <a href="pensamiento.html" class="tab-link active">🧠<br>Pensamiento logico</a>
+    <a href="scratch.html" class="tab-link active">😸<br> Scratch</a>
+</nav>
+
+<main class="main-content">
+    <div class="text">
+        <h1>Más allá del Juego: Pensamiento Lógico en Acción</h1>
+        <p>En un mundo cada vez más digital, la educación del siglo XXI nos exige dejar de ser simples usuarios de tecnología para convertirnos en sus creadores. El dominio del pensamiento lógico y la programación se ha transformado en una capacidad crucial que permite a los estudiantes abordar desafíos de manera creativa y efectiva.
+El proyecto trata sobre el desarrollo del pensamiento lógico y la programación básica mediante la creación de videojuegos educativos usando Scratch. Se eligió porque muchos estudiantes tienen dificultades para aprender programación de forma tradicional. El uso de videojuegos permite un aprendizaje más dinámico, motivador y acorde a la era digital.</p>
+    </div>
+    <div class="image">
+        <img src="icono.png" alt="icon">
+    </div>
+</main>
+
+<main class="main-content">
+    <div class="text">
+        <h1>Mira el siguiente video :</h1>
+        </div>
+
+       <iframe width="560" height="315" src="https://www.youtube.com/embed/wfNDlqUIwxk?si=sleX7G6Yh7EXyqxr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>         </div>
+     
+</main>
+     
+<footer>
+<p>Proyecto de grado  | 2025 - 2026</p>
+</footer>
+
+</body>
+</html>

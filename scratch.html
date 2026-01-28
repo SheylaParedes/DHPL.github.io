@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Scratch</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --blue: #3498db; --orange: #f39c12; --bg: #f4f7f6; }
+        body { font-family: 'Quicksand', sans-serif; margin: 0; background: var(--bg); }
+        
+        header {
+    background-color: #3498db;
+    padding: 10px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.logo-container {
+    background: white;
+    padding: 8px 15px;
+    border-radius: 15px; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    transition: transform 0.2s;
+}
+
+.logo-container:hover {
+    transform: scale(1.05); 
+}
+
+.logo-img {
+    height: 45px; 
+    width: auto;
+    display: block;
+}
+
+.top-nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+        .tabs-nav { display: flex; justify-content: center; gap: 15px; margin-top: -30px; }
+        .tab-link { 
+            background: white; text-decoration: none; color: #333; padding: 20px; width: 120px; 
+            text-align: center; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); transition: 0.3s; 
+            font-weight: bold; border-bottom: 5px solid transparent;
+        }
+        .tab-link:hover { transform: translateY(-5px); }
+    
+        .tab-link.active { border-bottom: 5px solid var(--orange); color: var(--blue); }
+
+        .main-content { 
+            max-width: 1000px; margin: 50px auto; background: white; padding: 40px; 
+            border-radius: 20px; display: flex; align-items: center; gap: 40px; 
+        }
+        .text { flex: 1; }
+        .image { flex: 1; }
+        .image img { width: 100%; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        h1 { color: var(--blue); }
+
+        footer{
+  background:#2d2d2d;
+  color:white;
+  text-align:center;
+  padding:30px;
+  margin-top:40px;
+}
+
+@media(max-width:768px){
+  .grid-2{
+    grid-template-columns:1fr;
+  }
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo-container">
+        <img src="LOGO.png" alt="Logo DHPL" class="logo-img">
+    </a>
+    
+    <nav class="top-nav">
+        <a href="Información.html">Aprende</a>
+        <a href="videojuegos.html">Juega</a>
+    </nav>
+</header>
+
+<div style="background: var(--blue); height: 80px;"></div>
+
+<nav class="tabs-nav">
+    <a href="Información.html" class="tab-link active">📄<br>Información</a>
+    <a href="pensamiento.html" class="tab-link active">🧠<br>Pensamiento logico</a>
+    <a href="scratch.html" class="tab-link active">😸<br> Scratch</a>
+</nav>
+
+<main class="main-content">
+    <div class="text">
+        <h1> ¿Qué es Scratch?</h1>
+        <p> Scratch es un lenguaje de programación visual y una plataforma educativa creada por el Instituto Tecnológico de Massachusetts (MIT), que permite a los estudiantes aprender programación de forma sencilla mediante bloques gráficos que se encajan entre sí para crear animaciones, historias interactivas y videojuegos, desarrollando el pensamiento lógico y la creatividad sin necesidad de escribir código complejo.</p>
+    </div>
+    <div class="image">
+        <img src="imagen6.png" alt="icon">
+    </div>
+</main>
+
+<main class="main-content">
+    <div class="text">
+        <h1>Historia de Scratch</h1>
+        <p>Scratch es una plataforma de programación visual creada por el MIT Media Lab con la finalidad de acercar la programación a niños y jóvenes de una manera sencilla, creativa y accesible. Su desarrollo comenzó en el año 2003 y fue presentada oficialmente en 2007 como una herramienta educativa gratuita que permite a los estudiantes crear animaciones, historias interactivas y videojuegos mediante el uso de bloques gráficos. Gracias a este enfoque visual, los usuarios pueden comprender la lógica de la programación sin necesidad de enfrentarse a lenguajes complejos, lo que facilita un aprendizaje progresivo y motivador.<br>
+
+Desde sus inicios, Scratch fue pensada como una herramienta que promueve el aprendizaje a través de la experimentación y la creatividad. La plataforma permite que los estudiantes no solo desarrollen proyectos propios, sino que también compartan sus creaciones con otros usuarios, exploren proyectos existentes y los modifiquen según sus ideas. Este intercambio fomenta el trabajo colaborativo y ayuda a que los estudiantes aprendan de sus errores, mejoren sus habilidades y ganen confianza en su capacidad para resolver problemas mediante la tecnología.<br>
+
+En el ámbito educativo, Scratch ha demostrado ser una herramienta muy efectiva para introducir la programación básica y el pensamiento lógico en niveles escolares. Su diseño intuitivo facilita la comprensión de conceptos como secuencias, bucles, condicionales, eventos y variables de una manera práctica y significativa. Por esta razón, Scratch se ha convertido en una de las plataformas más utilizadas en contextos educativos, ya que no solo enseña programación, sino que también estimula la creatividad, el razonamiento lógico y el interés de los estudiantes por aprender a través de la tecnología.</p>
+</div>
+    <div class="image">
+        <img src="imagen11.png" alt="icon">
+    </div>
+</main>
+<main class="main-content">
+    <div class="text">
+        <h1>Ventajas de Scratch en la educación</h1>
+        <ul class="logic-list">
+                    <li>Facilita el aprendizaje de la programación.</li>
+                <li>Desarrolla el pensamiento lógico.</li>
+                <li>Fomenta la creatividad.</li>
+                <li>Promueve la resolución de problemas.</li>
+                <li>Motiva el aprendizaje lúdico.</li>
+                <li>Favorece el trabajo colaborativo.</li>
+                <li>No requiere conocimientos previos.</li>
+                <li>Es gratuito y accesible.</li>
+                </ul>
+</div>
+    <div class="image">
+        <img src="imagens.png" alt="icon">
+    </div>
+</main>
+     <main class="main-content">
+    <div class="text">
+        <h1>Uso de Scratch en bachillerato</h1>
+        <p>Scratch se utiliza en el bachillerato como una herramienta educativa para introducir a los estudiantes en la programación básica y el pensamiento computacional. Permite crear videojuegos, animaciones y proyectos interactivos, fortaleciendo el razonamiento lógico y la creatividad.</p>
+            <div class="image">
+         <img src="Scratch.webp" alt="icon">
+        </div>
+</main>
+<footer>
+<p>Proyecto de grado  | 2025 - 2026</p>
+</footer>
+
+</body>
+</html>
